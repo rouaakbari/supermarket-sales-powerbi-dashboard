@@ -3,8 +3,6 @@
 ## 📊 Project Overview
 Developed an interactive Power BI dashboard analyzing supermarket sales performance across three branches in Myanmar (Naypyitaw, Yangon, and Mandalay) from January to March 2019. The dashboard provides dynamic insights into sales trends, customer demographics, and operational risks to support business decision-making.
 
-*(Optional: If you have a screenshot of your dashboard, upload the image to GitHub and replace the link below with your image file name)*
-<!-- ![Dashboard Screenshot](dashboard_screenshot.png) -->
 
 ## 🛠️ Tools Used
 *   **Power BI:** Data modeling, DAX measures, and interactive visualization (drill-downs, slicers, KPI cards).
